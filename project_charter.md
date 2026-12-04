@@ -262,7 +262,7 @@ To be completed in a later workshop.
 
 ##### Probability and Impact Matrix
 
-To be completed.
+![Probability and Impact Matrix](images/Risk_Matrix.png)
  
 #### 2.8.2 Assumptions
  
