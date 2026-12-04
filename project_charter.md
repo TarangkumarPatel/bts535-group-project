@@ -245,8 +245,24 @@ To be completed in a later workshop.
 ### 2.8 Project Risks, Assumptions, and Constraints
  
 #### 2.8.1 Risks
- 
-To be completed in a later workshop.
+
+##### Risk Register
+
+| **Risk ID** | **Description** | **Likelihood** | **Impact** | **Risk Owner** |
+|-------------|-----------------|----------------|------------|----------------|
+| R1 | The local AI model runs too slowly on normal laptops without a strong graphics card, so answers take too long. | High | High | Festus Sabu |
+| R2 | The AI gives wrong or made-up answers that are not based on the user's files. | Medium | High | Festus Sabu |
+| R3 | Some files cannot be read correctly, such as scanned PDFs, password-protected files or unusual Word formatting. | Medium | Medium | Faith Sam |
+| R4 | The desktop installer does not work on some computers or operating systems (Windows, macOS or Linux). | Medium | High | Jaishnav Prasad |
+| R5 | A team member is unavailable for a while (exams, part-time jobs or illness), which delays sprint work. | High | Medium | Tarangkumar Patel |
+| R6 | New features keep being added beyond the planned MVP (scope creep), so the team runs out of time. | Medium | Medium | Tarangkumar Patel |
+| R7 | A library or tool sends user data outside the computer by mistake (for example, usage tracking), which breaks the app's privacy promise. | Low | High | Faith Sam |
+| R8 | An open-source library we depend on (such as LangChain or ChromaDB) changes or breaks after an update. | Medium | Low | Jaishnav Prasad |
+| R9 | Hardware for testing (the Mac mini) costs more than planned in the budget. | Low | Low | Tarangkumar Patel |
+
+##### Probability and Impact Matrix
+
+To be completed.
  
 #### 2.8.2 Assumptions
  
