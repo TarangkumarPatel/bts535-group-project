@@ -263,6 +263,12 @@ To be completed in a later workshop.
 ##### Probability and Impact Matrix
 
 ![Probability and Impact Matrix](images/Risk_Matrix.png)
+
+The matrix places each risk from the Risk Register by its **likelihood** (vertical) and its **impact** (horizontal). The colour of each box shows how urgently the team needs to respond.
+
+- **High priority (red, act now):** R1 (local AI model too slow), R2 (wrong or made-up AI answers), R4 (installer fails on some systems) and R5 (team member unavailable). We test the app on normal laptops every sprint, make answers show which files they came from, test the installer on Windows, macOS and Linux, and share tasks so another member can cover.
+- **Medium priority (yellow, plan a response):** R3 (some files cannot be read), R6 (scope creep) and R7 (data leaves the computer). We have a plan for each and review them at every sprint review.
+- **Low priority (green, monitor):** R8 (open-source library changes) and R9 (hardware costs more). We keep an eye on these and act only if they get worse.
  
 #### 2.8.2 Assumptions
  
